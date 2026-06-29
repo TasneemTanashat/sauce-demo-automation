@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-29T22:53:45 EET" name="Default suite" finished-at="2026-06-29T22:54:29 EET" duration-ms="43479">
+    <groups>
+    </groups>
+    <test started-at="2026-06-29T22:53:45 EET" name="Default test" finished-at="2026-06-29T22:54:29 EET" duration-ms="43479">
+      <class name="project1.Project1">
+        <test-method is-config="true" signature="ThisIsMySetup()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:53:45 EET" name="ThisIsMySetup" finished-at="2026-06-29T22:53:47 EET" duration-ms="1508" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ThisIsMySetup -->
+        <test-method is-config="true" signature="myBeforeMethodThisWillBeRunBeforeAnyTest()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:53:47 EET" name="myBeforeMethodThisWillBeRunBeforeAnyTest" finished-at="2026-06-29T22:53:50 EET" duration-ms="3004" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeMethodThisWillBeRunBeforeAnyTest -->
+        <test-method signature="LoginTest()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:53:50 EET" name="LoginTest" finished-at="2026-06-29T22:53:51 EET" duration-ms="564" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginTest -->
+        <test-method is-config="true" signature="myBeforeMethodThisWillBeRunBeforeAnyTest()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:53:51 EET" name="myBeforeMethodThisWillBeRunBeforeAnyTest" finished-at="2026-06-29T22:53:54 EET" duration-ms="3013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeMethodThisWillBeRunBeforeAnyTest -->
+        <test-method signature="AddToCart_AllItems()[pri:1, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:53:54 EET" name="AddToCart_AllItems" finished-at="2026-06-29T22:53:55 EET" duration-ms="1426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddToCart_AllItems -->
+        <test-method is-config="true" signature="myBeforeMethodThisWillBeRunBeforeAnyTest()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:53:55 EET" name="myBeforeMethodThisWillBeRunBeforeAnyTest" finished-at="2026-06-29T22:53:58 EET" duration-ms="3021" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeMethodThisWillBeRunBeforeAnyTest -->
+        <test-method signature="RemoveFromCart()[pri:2, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:53:58 EET" name="RemoveFromCart" finished-at="2026-06-29T22:54:00 EET" duration-ms="2040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RemoveFromCart -->
+        <test-method is-config="true" signature="myBeforeMethodThisWillBeRunBeforeAnyTest()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:00 EET" name="myBeforeMethodThisWillBeRunBeforeAnyTest" finished-at="2026-06-29T22:54:03 EET" duration-ms="3007" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeMethodThisWillBeRunBeforeAnyTest -->
+        <test-method signature="printTest()[pri:3, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:03 EET" name="printTest" finished-at="2026-06-29T22:54:03 EET" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- printTest -->
+        <test-method is-config="true" signature="myBeforeMethodThisWillBeRunBeforeAnyTest()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:03 EET" name="myBeforeMethodThisWillBeRunBeforeAnyTest" finished-at="2026-06-29T22:54:06 EET" duration-ms="3013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeMethodThisWillBeRunBeforeAnyTest -->
+        <test-method signature="RemoveOneItem()[pri:4, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:06 EET" name="RemoveOneItem" finished-at="2026-06-29T22:54:07 EET" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RemoveOneItem -->
+        <test-method is-config="true" signature="myBeforeMethodThisWillBeRunBeforeAnyTest()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:07 EET" name="myBeforeMethodThisWillBeRunBeforeAnyTest" finished-at="2026-06-29T22:54:10 EET" duration-ms="3021" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeMethodThisWillBeRunBeforeAnyTest -->
+        <test-method signature="AddOneItem()[pri:5, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:10 EET" name="AddOneItem" finished-at="2026-06-29T22:54:10 EET" duration-ms="568" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddOneItem -->
+        <test-method is-config="true" signature="myBeforeMethodThisWillBeRunBeforeAnyTest()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:10 EET" name="myBeforeMethodThisWillBeRunBeforeAnyTest" finished-at="2026-06-29T22:54:13 EET" duration-ms="3011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeMethodThisWillBeRunBeforeAnyTest -->
+        <test-method signature="GoToCart()[pri:6, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:13 EET" name="GoToCart" finished-at="2026-06-29T22:54:14 EET" duration-ms="298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GoToCart -->
+        <test-method is-config="true" signature="myBeforeMethodThisWillBeRunBeforeAnyTest()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:14 EET" name="myBeforeMethodThisWillBeRunBeforeAnyTest" finished-at="2026-06-29T22:54:17 EET" duration-ms="3005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeMethodThisWillBeRunBeforeAnyTest -->
+        <test-method signature="GoToCheckOut()[pri:7, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:17 EET" name="GoToCheckOut" finished-at="2026-06-29T22:54:17 EET" duration-ms="436" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GoToCheckOut -->
+        <test-method is-config="true" signature="myBeforeMethodThisWillBeRunBeforeAnyTest()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:17 EET" name="myBeforeMethodThisWillBeRunBeforeAnyTest" finished-at="2026-06-29T22:54:20 EET" duration-ms="3014" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeMethodThisWillBeRunBeforeAnyTest -->
+        <test-method signature="FillTheInformation()[pri:8, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:20 EET" name="FillTheInformation" finished-at="2026-06-29T22:54:25 EET" duration-ms="4539" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FillTheInformation -->
+        <test-method is-config="true" signature="myBeforeMethodThisWillBeRunBeforeAnyTest()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:25 EET" name="myBeforeMethodThisWillBeRunBeforeAnyTest" finished-at="2026-06-29T22:54:28 EET" duration-ms="3005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeMethodThisWillBeRunBeforeAnyTest -->
+        <test-method signature="backToHomepage()[pri:9, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:28 EET" name="backToHomepage" finished-at="2026-06-29T22:54:29 EET" duration-ms="1274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- backToHomepage -->
+        <test-method is-config="true" signature="postTesting()[pri:0, instance:project1.Project1@13518f37]" started-at="2026-06-29T22:54:29 EET" name="postTesting" finished-at="2026-06-29T22:54:29 EET" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postTesting -->
+      </class> <!-- project1.Project1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
