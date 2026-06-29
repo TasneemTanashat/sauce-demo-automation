@@ -92,7 +92,7 @@ public class Project1 {
 		String firstItemName = ItemsNames.get(0).getText();
 		String firstItemPrice = ItemsPrices.get(0).getText();
 
-//	Double.parseDouble(firstPrice)*10 ; 
+    //	Double.parseDouble(firstPrice)*10 ; 
 
 		System.out.println(firstItemName + "->" + Double.parseDouble(firstItemPrice.replace("$", " ")) + " Dollar");
 
