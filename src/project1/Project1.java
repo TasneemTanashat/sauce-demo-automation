@@ -62,11 +62,6 @@ public class Project1 {
 	@Test(priority = 2)
 	public void RemoveFromCart() {
 
-		if (isCalled) {
-			return;
-		}
-
-		isCalled = true;
 
 		List<WebElement> AllRemoveFromCartButtons = driver.findElements(By.className("btn_secondary"));
 
@@ -75,11 +70,20 @@ public class Project1 {
 			AllRemoveFromCartButtons.get(i).click();
 		}
 
+
+		if (isCalled) {
+			
+			AddToCart_AllItems();
+			return;
+		}
+
+		isCalled = true;
+		
 		AddToCart_AllItems();
 
 		RemoveFromCart();
 
-		AddToCart_AllItems();
+		
 
 	}
 
