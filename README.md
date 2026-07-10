@@ -46,6 +46,7 @@ The goal of this project is to simulate real user actions and validate core func
 ---
 
 ## 👩‍💻 Author
-Done by ToTo
+
+Eng.Tasneem Tanashat
 
 
